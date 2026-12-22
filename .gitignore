@@ -1,0 +1,7 @@
+*.bak
+*.key
+*.sha256
+.env*
+__pycache__/
+*.wav
+*.mp3
