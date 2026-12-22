@@ -1,0 +1,1 @@
+# getac-voxcmp2-speaker-1.0.0.0
